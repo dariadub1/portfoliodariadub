@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>Дарья Дубовскова — веб-дизайнер | Портфолио</title>
+  <meta name="description" content="Портфолио Дарьи Дубовсковой — веб-дизайнера. Сайты, лендинги, интерфейсы.">
+  <meta name="robots" content="index, follow">
+  <meta name="author" content="Дарья Дубовскова">
+  <link rel="canonical" href="https://dariadub1.github.io/portfolio/">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Дарья Дубовскова — веб-дизайнер">
+  <meta property="og:description" content="Портфолио веб-дизайнера: сайты, приложения, лендинги.">
+  <meta property="og:url" content="https://dariadub1.github.io/portfolio/">
+
+  <link rel="icon" type="image/svg+xml" href="./favicons/favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="./favicons/32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="./favicons/16x16.png">
+
+  <link rel="stylesheet" href="./css/style.css">
+
+  <script src="./js/vendor/gsap.min.js" defer></script>
+  <script src="./js/script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти к содержанию</a>
+
+  <div class="page">
+    <header class="header" id="header">
+      <nav class="nav" aria-label="Основная навигация">
+        <a href="#hero" class="nav__logo">Дарья<span>.</span></a>
+
+        <ul class="nav__menu" id="nav-menu">
+          <li><a href="#about" class="nav__link">Обо мне</a></li>
+          <li><a href="#projects" class="nav__link">Проекты</a></li>
+          <li><a href="#skills" class="nav__link">Навыки</a></li>
+          <li><a href="#contact" class="nav__link">Контакты</a></li>
+        </ul>
+
+        <button class="nav__burger" id="burger" aria-label="Открыть меню" aria-expanded="false" aria-controls="nav-menu">
+          <span></span><span></span><span></span>
+        </button>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="hero" id="hero">
+        <div class="hero__content">
+          <p class="hero__greeting">Привет, я</p>
+          <h1 class="hero__title">Дарья Дубовскова</h1>
+          <p class="hero__subtitle">Веб-дизайнер, который делает сайты понятными и красивыми</p>
+          <a href="#projects" class="btn btn--primary">Смотреть проекты</a>
+        </div>
+        <img class="hero__avatar" src="./images/avatar.jpg" alt="Фотография Дарьи Дубовсковой — веб-дизайнера" width="300" height="300">
+      </section>
+
+      <section class="section" id="about">
+        <h2 class="section__title">Обо мне</h2>
+        <div class="section__content">
+          <p>Меня зовут Дарья. Я создаю сайты, интерфейсы и лендинги: от идеи и прототипа до вёрстки. Люблю чистую типографику, аккуратные сетки и анимации, которые не мешают, а помогают.</p>
+          <p>В работе использую HTML, CSS, JavaScript, Figma и базовые библиотеки вроде GSAP. Мне важно, чтобы сайт был удобен на телефоне и понятен с первого взгляда.</p>
+        </div>
+      </section>
+
+      <section class="section" id="projects">
+        <h2 class="section__title">Проекты</h2>
+
+        <div class="filters" role="tablist" aria-label="Фильтр проектов">
+          <button class="filter-btn filter-btn--active" data-filter="all">Все</button>
+          <button class="filter-btn" data-filter="app">Приложения</button>
+          <button class="filter-btn" data-filter="landing">Лендинги</button>
+        </div>
+
+        <div class="projects-grid" id="projects-grid">
+          <article class="project-card" data-category="app" data-gsap="card">
+            <img class="project-card__preview" src="./images/project-weather.svg" alt="Иконка проекта «Погода в Санкт-Петербурге»" width="280" height="140">
+            <h3 class="project-card__title">Погода в Санкт-Петербурге</h3>
+            <p class="project-card__desc">Веб-приложение, которое показывает текущую погоду в СПб через Open-Meteo API.</p>
+            <button class="btn btn--small" data-open-modal="weather">Подробнее</button>
+          </article>
+
+          <article class="project-card" data-category="app" data-gsap="card">
+            <img class="project-card__preview" src="./images/project-timer.svg" alt="Иконка проекта «Таймер»" width="280" height="140">
+            <h3 class="project-card__title">Таймер</h3>
+            <p class="project-card__desc">Простой таймер с паузой, сбросом и звуковым сигналом по окончании.</p>
+            <button class="btn btn--small" data-open-modal="timer">Подробнее</button>
+          </article>
+
+          <article class="project-card" data-category="landing" data-gsap="card">
+            <img class="project-card__preview" src="./images/project-studio.svg" alt="Иконка проекта «Лендинг IT-студии Пиксель»" width="280" height="140">
+            <h3 class="project-card__title">Лендинг IT-студии «Пиксель»</h3>
+            <p class="project-card__desc">Лендинг с Canvas-анимацией: сеть частиц, реагирующая на курсор.</p>
+            <button class="btn btn--small" data-open-modal="studio">Подробнее</button>
+          </article>
+        </div>
+        <p class="projects-note" id="projects-note"></p>
+      </section>
+
+      <section class="section" id="skills">
+        <h2 class="section__title">Навыки</h2>
+        <ul class="skills-list">
+          <li class="skill"><span>HTML / CSS</span><div class="skill__bar"><div class="skill__fill" style="--level: 90%"></div></div></li>
+          <li class="skill"><span>JavaScript</span><div class="skill__bar"><div class="skill__fill" style="--level: 75%"></div></div></li>
+          <li class="skill"><span>Figma</span><div class="skill__bar"><div class="skill__fill" style="--level: 85%"></div></div></li>
+          <li class="skill"><span>Адаптивная вёрстка</span><div class="skill__bar"><div class="skill__fill" style="--level: 80%"></div></div></li>
+        </ul>
+      </section>
+
+      <section class="section" id="contact">
+        <h2 class="section__title">Связаться со мной</h2>
+
+        <form class="form" id="contact-form" novalidate>
+          <div class="form__group">
+            <label for="name" class="form__label">Ваше имя</label>
+            <input type="text" id="name" name="name" class="form__input" required>
+            <span class="form__error" id="name-error"></span>
+          </div>
+
+          <div class="form__group">
+            <label for="email" class="form__label">Email</label>
+            <input type="email" id="email" name="email" class="form__input" required>
+            <span class="form__error" id="email-error"></span>
+          </div>
+
+          <div class="form__group">
+            <label for="message" class="form__label">Сообщение</label>
+            <textarea id="message" name="message" rows="4" class="form__input" required></textarea>
+            <span class="form__error" id="message-error"></span>
+          </div>
+
+          <button type="submit" class="btn btn--primary">Отправить</button>
+          <p class="form__status" id="form-status" role="status"></p>
+        </form>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>© 2026 Дарья Дубовскова. Веб-дизайн.</p>
+      <p><a href="https://github.com/dariadub1" target="_blank" rel="noopener noreferrer">GitHub: dariadub1</a></p>
+    </footer>
+  </div>
+
+  <div class="modal" id="modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal__overlay" data-close-modal></div>
+    <div class="modal__content">
+      <button class="modal__close" aria-label="Закрыть" data-close-modal>×</button>
+      <h3 class="modal__title" id="modal-title"></h3>
+      <p class="modal__text" id="modal-text"></p>
+      <a class="btn btn--primary" id="modal-link" href="#" target="_blank" rel="noopener noreferrer">Открыть проект</a>
+    </div>
+  </div>
+</body>
+</html>

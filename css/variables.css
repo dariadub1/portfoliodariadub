@@ -1,0 +1,18 @@
+:root {
+    --color-pink: #ff6b9d;
+    --color-pink-dark: #e84c7f;
+    --color-pink-light: #ffe4ec;
+    --color-white: #ffffff;
+    --color-gray: #6b6b7b;
+    --color-text: #2a2a35;
+    --color-border: #f2d4de;
+  
+    --radius: 16px;
+    --radius-sm: 10px;
+    --shadow: 0 4px 20px rgba(255, 107, 157, 0.15);
+    --shadow-hover: 0 8px 30px rgba(255, 107, 157, 0.3);
+  
+    --font: 'Inter', Arial, sans-serif;
+    --container: 1100px;
+    --transition: 0.25s ease;
+  }
